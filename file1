@@ -1,2 +1,6 @@
 file1 created from master branch
+<<<<<<< HEAD
 file1 append from feature1 branch
+=======
+file1 modified from feature2 branch
+>>>>>>> feature2
